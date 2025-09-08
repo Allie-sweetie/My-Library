@@ -1,0 +1,122 @@
+<rdf:RDF
+ xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+ xmlns:z="http://www.zotero.org/namespaces/export#"
+ xmlns:dcterms="http://purl.org/dc/terms/"
+ xmlns:prism="http://prismstandard.org/namespaces/1.2/basic/"
+ xmlns:dc="http://purl.org/dc/elements/1.1/"
+ xmlns:bib="http://purl.org/net/biblio#"
+ xmlns:foaf="http://xmlns.com/foaf/0.1/"
+ xmlns:link="http://purl.org/rss/1.0/modules/link/">
+    <bib:Article rdf:about="https://www.science.org/doi/10.1126/science.adf4478">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <prism:volume>385</prism:volume>
+                <dc:title>Science</dc:title>
+                <dc:identifier>DOI 10.1126/science.adf4478</dc:identifier>
+                <prism:number>6709</prism:number>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Guo</foaf:surname>
+                        <foaf:givenName>Pengfei</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Li</foaf:surname>
+                        <foaf:givenName>Bing</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Dong</foaf:surname>
+                        <foaf:givenName>Wei</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Zhou</foaf:surname>
+                        <foaf:givenName>Huabin</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Wang</foaf:surname>
+                        <foaf:givenName>Li</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Su</foaf:surname>
+                        <foaf:givenName>Ting</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Carl</foaf:surname>
+                        <foaf:givenName>Christopher</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Zheng</foaf:surname>
+                        <foaf:givenName>Yonggang</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Hong</foaf:surname>
+                        <foaf:givenName>Yang</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Deng</foaf:surname>
+                        <foaf:givenName>Hua</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Pan</foaf:surname>
+                        <foaf:givenName>Duojia</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_565"/>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>/unread</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:title>PI4P-mediated solid-like Merlin condensates orchestrate Hippo pathway regulation</dc:title>
+        <dcterms:abstract>Despite recent studies implicating liquid-like biomolecular condensates in diverse cellular processes, many biomolecular condensates exist in a solid-like state, and their function and regulation are less understood. We show that the tumor suppressor Merlin, an upstream regulator of the Hippo pathway, localizes to both cell junctions and medial apical cortex in Drosophila epithelia, with the latter forming solid-like condensates that activate Hippo signaling. Merlin condensation required phosphatidylinositol-4-phosphate (PI4P)–mediated plasma membrane targeting and was antagonistically controlled by Pez and cytoskeletal tension through plasma membrane PI4P regulation. The solid-like material properties of Merlin condensates are essential for physiological function and protect the condensates against external perturbations. Collectively, these findings uncover an essential role for solid-like condensates in normal physiology and reveal regulatory mechanisms for their formation and disassembly.</dcterms:abstract>
+        <dc:date>2024-08-09</dc:date>
+        <z:language>en-US</z:language>
+        <z:libraryCatalog>science.org (Atypon)</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.science.org/doi/10.1126/science.adf4478</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-08 06:22:02</dcterms:dateSubmitted>
+        <dc:description>Publisher: American Association for the Advancement of Science
+TLDR: The physical state of Merlin, a key upstream regulator of the Hippo pathway and a classic tumor suppressor whose mutations underlie the human disease neurofibromatosis type II (NF2), dictates its physiological function and regulation in Hippo signaling.</dc:description>
+        <bib:pages>eadf4478</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_565">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/565/Guo et al. - 2024 - PI4P-mediated solid-like Merlin condensates orchestrate Hippo pathway regulation.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.science.org/doi/pdf/10.1126/science.adf4478</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-09-08 06:22:10</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+</rdf:RDF>
